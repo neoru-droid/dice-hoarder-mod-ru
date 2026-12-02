@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/dice-hoarder/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
+
+# Dice Hoarder - Mod Menu & Cheat Engine Table (.CT)
+
+In-game F1 mod menu, .CT table, and level 4 starter save: max all 8 skills, infinite stamina, 3x grab range, auto-craft, and auto-sorting.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- +5 skill points, +1 character level, and upgrade all 8 skills to level 5
+- Infinite stamina, zero cooldowns, 100% sorting crit chance, and 3x reach
+- 3x bright flashlight, time-of-day control, anti-capture shield, auto-craft, and auto-sort
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [1/66](https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db019a904a5062d934a8e368261ec4e9fccdfc16ab) (`DiceHoarder-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/dice-hoarder/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Dice Hoarder - Мод-меню, сохранение и таблица .CT
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/dice-hoarder/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)**
