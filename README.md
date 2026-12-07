@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/dice-hoarder/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dice-hoarder/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
 
 # Dice Hoarder - Mod Menu & Cheat Engine Table (.CT)
 
@@ -23,14 +23,14 @@ VirusTotal: [1/66](https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db0
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/dice-hoarder/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
+- [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Dice Hoarder - Мод-меню, сохранение и таблица .CT
 
@@ -41,7 +41,7 @@ VirusTotal: [1/66](https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db0
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases/download/v1.0.0/DiceHoarder-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)**
-- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ![Dice Hoarder - Мод-меню](docs/screenshots/cover_wide.png)
 
