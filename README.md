@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dice-hoarder/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/dice-hoarder/)
 
 # Dice Hoarder - Mod Menu & Cheat Engine Table (.CT)
 
 In-game F1 mod menu, .CT table, and level 4 starter save: max all 8 skills, infinite stamina, 3x grab range, auto-craft, and auto-sorting.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/dice-hoarder/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
 2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [1/66](https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db019a904a5062d934a8e368261ec4e9fccdfc16ab) (`DiceHoarder-Trainer-RU-v1.0.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/dice-hoarder/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/dice-hoarder/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,14 +37,17 @@ VirusTotal: [1/66](https://www.virustotal.com/gui/file/86e159407d2054a5fc7f86db0
 
 # Dice Hoarder - Мод-меню, сохранение и таблица .CT
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/dice-hoarder/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)**
-
 Сохранение на 4 уровень, прокачка всех 8 навыков, бесконечная выносливость, дальний захват `x3` и автосортировка + таблица `.CT` (`v1.0`, Windows и Steam Deck).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dice-hoarder/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases/download/v1.0.0/DiceHoarder-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases)
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc)**
-- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/dice-hoarder/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/dice-hoarder-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/0585ec01-e32d-46a6-87fe-edee2045a9fc) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Dice Hoarder - Мод-меню](docs/screenshots/cover_wide.png)
 
